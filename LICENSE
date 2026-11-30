@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 guvanch
+Copyright (c) 2026 BindPanel authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Note: BIND9 itself is a product of Internet Systems Consortium and is
+licensed under MPL 2.0. BindPanel is an independent implementation, it does
+not include or derive from ISC source code. The BIND project repository
+(https://github.com/isc-projects/bind9) is referenced only for formats and
+protocols.
