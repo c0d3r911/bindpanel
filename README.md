@@ -74,13 +74,13 @@ creation and deletion included, is done by the panel itself through rndc.
 
 ## Documentation
 
-- [docs/INSTALL.md](docs/INSTALL.md): build, install, permissions, systemd.
-- [docs/ADMIN.md](docs/ADMIN.md): settings, zones, serial, roles, TOTP,
+- [docs/INSTALL.md](https://gitlab.cydefend.pro/guvanch/bindpanel/-/wikis/Installation-and-startup): build, install, permissions, systemd.
+- [docs/ADMIN.md](https://gitlab.cydefend.pro/guvanch/bindpanel/-/wikis/Configuration-and-administration): settings, zones, serial, roles, TOTP,
   operations and troubleshooting.
 
-Russian versions: [README_RU.md](README_RU.md),
-[docs/INSTALL_RU.md](docs/INSTALL_RU.md),
-[docs/ADMIN_RU.md](docs/ADMIN_RU.md).
+Russian versions: [README_RU.md](https://gitlab.cydefend.pro/guvanch/bindpanel/-/blob/main/README_RU.md),
+[docs/INSTALL_RU.md](https://gitlab.cydefend.pro/guvanch/bindpanel/-/wikis/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA),
+[docs/ADMIN_RU.md](https://gitlab.cydefend.pro/guvanch/bindpanel/-/wikis/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5).
 
 ## Requirements
 
